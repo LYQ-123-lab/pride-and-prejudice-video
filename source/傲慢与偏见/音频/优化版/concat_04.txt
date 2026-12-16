@@ -1,0 +1,4 @@
+file 'c:/Users/41339/Desktop/刘源泉作业1/傲慢与偏见/音频/优化版/05_0.wav'
+file 'c:/Users/41339/Desktop/刘源泉作业1/傲慢与偏见/音频/优化版/05_1.wav'
+file 'c:/Users/41339/Desktop/刘源泉作业1/傲慢与偏见/音频/优化版/05_2.wav'
+file 'c:/Users/41339/Desktop/刘源泉作业1/傲慢与偏见/音频/优化版/05_3.wav'

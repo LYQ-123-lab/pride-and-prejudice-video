@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>傲慢与偏见 · 名著讲解视频全记录</title>
+<meta name="description" content="《傲慢与偏见：偏见是心灵的迷雾，傲慢是灵魂的高墙》名著讲解视频项目全记录：完整讲解视频、标题主题、八段字幕、生图与视频提示词、配音、剪映时间轴与八段成片。">
+<meta property="og:title" content="傲慢与偏见 · 名著讲解视频全记录">
+<meta property="og:description" content="从标题到成片，完整拆解一部名著讲解视频的生成步骤。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --paper:#f4efe5;
+  --paper-2:#fcf9f2;
+  --paper-3:#fffdf8;
+  --ink:#28251f;
+  --ink-soft:#4a443b;
+  --muted:#776f63;
+  --line:#e2d8c5;
+  --wine:#7c2c3b;
+  --wine-deep:#571d29;
+  --gold:#ae8549;
+  --green:#375346;
+  --shadow:0 18px 46px rgba(70,52,30,.10);
+  --shadow-sm:0 6px 18px rgba(70,52,30,.08);
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong",SimSun,Georgia,serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.45;background-image:radial-gradient(#c9bda4 0.5px,transparent 0.5px);background-size:22px 22px}
+.wrap{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,52px);background:rgba(250,246,237,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--serif);font-weight:700;letter-spacing:.06em;font-size:17px}
+.brand-mark{width:32px;height:32px;border-radius:50%;background:var(--wine);color:#f8e7c9;display:grid;place-items:center;font-size:15px;box-shadow:0 3px 10px rgba(124,44,59,.28)}
+.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.16em;color:var(--muted);font-weight:500;line-height:1}
+.nav-links{display:flex;gap:26px;font-size:13px;color:var(--ink-soft)}
+.nav-links a{position:relative;padding:6px 0;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--wine);transition:width .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--wine)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:15px;color:var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:760px;height:92vh;display:flex;align-items:center;overflow:hidden;background:#241c19}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:saturate(.82) brightness(.8)}
+.hero-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(28,21,18,.96) 0%,rgba(28,21,18,.86) 42%,rgba(28,21,18,.42) 74%,rgba(28,21,18,.30) 100%),linear-gradient(0deg,rgba(24,18,15,.85),transparent 40%)}
+.hero-inner{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:120px 24px 90px;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.28em;color:#e2c795;text-transform:uppercase}
+.eyebrow::before{content:"";width:30px;height:1px;background:#d2ab6b}
+.hero h1{font-family:var(--serif);font-size:clamp(38px,6vw,76px);line-height:1.24;color:#fff8ec;margin:22px 0 10px;font-weight:700;letter-spacing:.02em;max-width:900px;text-shadow:0 3px 24px rgba(0,0,0,.35)}
+.hero h1 em{font-style:normal;color:#e6c68c;display:block;font-size:.52em;letter-spacing:.08em;margin-top:18px;font-weight:500}
+.hero-sub{color:#efe3d0;font-size:clamp(15px,1.8vw,19px);max-width:640px;margin:20px 0 26px;line-height:1.9}
+.hero-tags{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:34px}
+.hero-tags span{border:1px solid rgba(232,207,160,.42);color:#eedfbe;padding:6px 14px;border-radius:100px;font-size:12px;background:rgba(255,255,255,.05);backdrop-filter:blur(4px)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:6px;font-size:14px;font-weight:600;letter-spacing:.03em;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,#a4414e,#7c2c3b);color:#fff;box-shadow:0 10px 26px rgba(124,44,59,.36)}
+.btn-ghost{border:1px solid rgba(233,209,166,.6);color:#f3e4c7;background:rgba(255,255,255,.05)}
+.hero-stats{position:absolute;left:0;right:0;bottom:0;z-index:3;background:rgba(24,18,15,.55);backdrop-filter:blur(10px);border-top:1px solid rgba(235,210,166,.2)}
+.hero-stats .inner{max-width:1180px;margin:auto;padding:20px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.hero-stats b{display:block;color:#f2ddb3;font-family:var(--serif);font-size:28px;line-height:1.2}
+.hero-stats span{font-size:12px;color:#d8c7ab;letter-spacing:.08em}
+
+/* ---------- section base ---------- */
+section{padding:100px 24px}
+.container{max-width:1180px;margin:0 auto}
+.sec-head{max-width:760px;margin-bottom:48px}
+.sec-kicker{font-size:12px;letter-spacing:.24em;color:var(--gold);font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.sec-kicker::before{content:"";width:26px;height:2px;background:var(--gold)}
+.sec-head h2{font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:1.35;margin:0 0 16px;color:var(--ink);letter-spacing:.02em}
+.sec-head p{color:var(--muted);font-size:15px;margin:0;line-height:1.95}
+
+/* ---------- theme ---------- */
+.theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.theme-card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:34px 30px;position:relative;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s}
+.theme-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.theme-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--wine)}
+.theme-card:nth-child(2)::before{background:var(--gold)}
+.theme-card:nth-child(3)::before{background:var(--green)}
+.theme-num{font-family:var(--serif);font-size:52px;color:var(--line);line-height:1;position:absolute;right:22px;top:18px}
+.theme-card h3{font-family:var(--serif);font-size:23px;margin:0 0 14px;color:var(--wine)}
+.theme-card:nth-child(2) h3{color:#96702f}
+.theme-card:nth-child(3) h3{color:var(--green)}
+.theme-card p{font-size:14px;color:var(--ink-soft);margin:0;line-height:1.95}
+
+/* ---------- pipeline ---------- */
+.pipeline{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.flow-list{position:relative;padding-left:6px}
+.flow-list::before{content:"";position:absolute;left:29px;top:22px;bottom:32px;width:2px;background:linear-gradient(var(--wine),var(--gold),var(--green))}
+.flow-item{position:relative;display:grid;grid-template-columns:60px 1fr;gap:26px;padding-bottom:30px}
+.flow-dot{width:58px;height:58px;border-radius:50%;background:var(--paper-3);border:2px solid var(--wine);display:grid;place-items:center;font-family:var(--serif);font-size:19px;color:var(--wine);z-index:2;box-shadow:0 0 0 6px var(--paper-2)}
+.flow-item:nth-child(3n+2) .flow-dot{border-color:#a67c3d;color:#96702f}
+.flow-item:nth-child(3n) .flow-dot{border-color:var(--green);color:var(--green)}
+.flow-body{background:var(--paper-3);border:1px solid var(--line);border-radius:10px;padding:24px 28px;box-shadow:var(--shadow-sm)}
+.flow-top{display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.flow-body h3{font-family:var(--serif);font-size:21px;margin:0;color:var(--ink)}
+.flow-file{font-family:ui-monospace,Consolas,monospace;font-size:11px;color:var(--muted);background:var(--paper);padding:4px 9px;border-radius:4px;border:1px solid var(--line)}
+.flow-body p{margin:10px 0 14px;font-size:14px;color:var(--ink-soft);line-height:1.9}
+.io{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:12px}
+.io .tag{background:rgba(124,44,59,.07);border:1px solid rgba(124,44,59,.18);color:var(--wine);border-radius:5px;padding:4px 10px}
+.io .tag.out{background:rgba(55,83,70,.07);border-color:rgba(55,83,70,.2);color:var(--green)}
+.io .arrow{color:var(--gold);font-weight:700}
+details{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+summary{cursor:pointer;font-size:12px;color:var(--muted);list-style:none;display:inline-flex;align-items:center;gap:7px;user-select:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"＋";color:var(--gold);font-weight:700}
+details[open] summary::before{content:"－"}
+.detail-text{font-size:13px;color:var(--ink-soft);margin:12px 0 0;padding:14px 16px;background:var(--paper);border-left:2px solid var(--gold);border-radius:0 6px 6px 0;line-height:1.9;white-space:pre-line}
+
+/* ---------- chapters ---------- */
+.chapters{display:flex;flex-direction:column;gap:28px}
+.chapter{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:30px;box-shadow:var(--shadow-sm);scroll-margin-top:86px;transition:box-shadow .25s,border-color .25s}
+.chapter:hover{box-shadow:var(--shadow);border-color:#d3c3a7}
+.chapter-head{display:flex;align-items:center;gap:16px;margin-bottom:24px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.chapter-num{font-family:var(--serif);font-size:30px;color:var(--gold);line-height:1;min-width:52px}
+.chapter-head h3{font-family:var(--serif);font-size:24px;margin:0;color:var(--ink)}
+.chapter-stage{margin-left:auto;font-size:12px;color:var(--wine);background:rgba(124,44,59,.07);border:1px solid rgba(124,44,59,.18);padding:5px 13px;border-radius:100px;white-space:nowrap}
+.chapter-grid{display:grid;grid-template-columns:330px 1fr;gap:30px;align-items:start}
+.media-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.frame{margin:0;background:#211b17;border-radius:9px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.frame .viewport{aspect-ratio:9/16;overflow:hidden;background:#1b1714;display:flex;align-items:center;justify-content:center}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame video{width:100%;height:100%;object-fit:contain;background:#171310}
+.frame figcaption{font-size:11px;color:var(--muted);text-align:center;padding:9px 5px;background:var(--paper-3)}
+.media-hint{font-size:11px;color:var(--muted);margin:12px 0 0;text-align:center}
+.sub-label{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700;margin-bottom:9px}
+.subtitle{font-family:var(--serif);font-size:16px;line-height:2;color:var(--ink-soft);margin:0 0 22px;min-height:96px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:7px 14px;font-size:12px;color:var(--muted);cursor:pointer;transition:all .2s}
+.tab:hover{border-color:var(--gold);color:var(--gold)}
+.tab.active{background:var(--wine);border-color:var(--wine);color:#fff}
+.panel{display:none}
+.panel.active{display:block}
+.panel p{margin:0;font-size:13px;line-height:1.95;color:var(--ink-soft);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.panel.muted-text p{color:var(--muted)}
+
+/* ---------- timeline ---------- */
+.timeline{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.table-wrap{overflow-x:auto;background:var(--paper-3);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow-sm)}
+table{width:100%;border-collapse:collapse;font-size:13px;min-width:720px}
+th{background:#efe7d8;color:var(--ink);text-align:left;padding:15px 18px;font-weight:700;letter-spacing:.05em;border-bottom:1px solid var(--line)}
+td{padding:14px 18px;border-bottom:1px solid var(--line);color:var(--ink-soft)}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#faf6ed}
+td code{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--wine)}
+.timeline-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:24px}
+.note{background:var(--paper-3);border:1px solid var(--line);border-radius:9px;padding:20px}
+.note b{display:block;font-family:var(--serif);font-size:16px;color:var(--wine);margin-bottom:8px}
+.note p{margin:0;font-size:13px;color:var(--muted);line-height:1.85}
+
+/* ---------- toolkit / files ---------- */
+.tool-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:44px}
+.tool{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:26px;box-shadow:var(--shadow-sm)}
+.tool h3{font-family:var(--serif);font-size:18px;margin:0 0 12px;color:var(--green)}
+.tool p{font-size:13px;color:var(--muted);margin:0 0 12px;line-height:1.85}
+.tool code{display:block;font-family:ui-monospace,Consolas,monospace;font-size:11px;color:var(--ink-soft);background:var(--paper);padding:8px 10px;border-radius:5px;margin-top:5px;border:1px solid var(--line);word-break:break-all}
+.file-title{font-family:var(--serif);font-size:21px;margin:0 0 18px}
+.file-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.file-link{display:flex;align-items:center;gap:15px;background:var(--paper-2);border:1px solid var(--line);border-radius:9px;padding:17px 19px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.file-link:hover{transform:translateX(4px);border-color:var(--gold);box-shadow:var(--shadow-sm)}
+.file-icon{width:36px;height:36px;flex:none;border-radius:7px;background:rgba(124,44,59,.09);color:var(--wine);display:grid;place-items:center;font-size:12px;font-weight:700;font-family:var(--serif)}
+.file-link b{display:block;font-size:14px;color:var(--ink)}
+.file-link span{font-size:11px;color:var(--muted);font-family:ui-monospace,Consolas,monospace}
+
+/* ---------- footer ---------- */
+footer{background:#211b18;color:#cfc0a8;padding:54px 24px 34px}
+.footer-inner{max-width:1180px;margin:auto}
+.footer-top{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.11)}
+.footer-top h2{font-family:var(--serif);color:#f4e5c6;font-size:26px;margin:0 0 8px}
+.footer-top p{margin:0;font-size:13px;color:#9d8f7a}
+.footer-bottom{padding-top:22px;font-size:12px;color:#8c7f6d;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.footer-bottom a{color:#d7b981;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- full film ---------- */
+.fullfilm{background:#221b18;color:#efe2cd;border-top:1px solid rgba(233,209,166,.14);border-bottom:1px solid rgba(233,209,166,.14)}
+.fullfilm .sec-kicker{color:#d9b87c}
+.fullfilm .sec-head h2{color:#f7e9cf}
+.fullfilm .sec-head p{color:#c5b59b}
+.fullfilm-grid{display:grid;grid-template-columns:1fr 320px;gap:60px;align-items:center}
+.film-meta{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 30px}
+.film-meta span{border:1px solid rgba(233,209,166,.32);color:#e8d3ac;border-radius:100px;padding:6px 14px;font-size:12px}
+.fullfilm .lead{font-family:var(--serif);font-size:clamp(17px,2vw,21px);line-height:2;color:#f0dfc0;margin:0 0 14px}
+.fullfilm .lead-sub{font-size:14px;color:#c1b199;line-height:2;margin:0}
+.film-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn-download{border:1px solid rgba(233,209,166,.45);color:#f0dfc0;background:rgba(255,255,255,.04)}
+.phone-frame{width:100%;max-width:310px;margin:0 auto;background:#14100e;border:8px solid #3a2f28;border-radius:26px;padding:0;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 1px rgba(233,209,166,.18)}
+.phone-frame video{width:100%;aspect-ratio:9/16;object-fit:contain;background:#100d0b;display:block}
+.phone-hint{text-align:center;font-size:11px;color:#9d8b71;margin:14px 0 0;letter-spacing:.06em}
+.fullfilm-note{margin-top:26px;font-size:12px;color:#a99a82;line-height:1.9}
+.fullfilm-note a{color:#e2c795;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- audio gallery ---------- */
+.audio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.audio-item{background:var(--paper-2);border:1px solid var(--line);border-radius:9px;padding:13px 16px;box-shadow:var(--shadow-sm)}
+.audio-item b{display:block;font-family:var(--serif);font-size:14px;color:var(--wine);margin-bottom:8px}
+.audio-item audio{width:100%;height:36px;display:block}
+
+/* ---------- responsive ---------- */
+@media(max-width:980px){
+  .fullfilm-grid{grid-template-columns:1fr;gap:36px}
+  .phone-frame{max-width:280px}
+
+  .nav-links{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:var(--paper-2);border-bottom:1px solid var(--line);padding:10px 20px;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:12px 0;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:block}
+  .chapter-grid{grid-template-columns:1fr}
+  .media-pair{max-width:420px}
+  .theme-grid,.tool-grid,.timeline-notes{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  section{padding:70px 18px}
+  .audio-grid{grid-template-columns:1fr}
+  .film-actions .btn{width:100%;justify-content:center}
+  .hero{min-height:670px;height:auto}
+  .hero-inner{padding:110px 18px 130px}
+  .hero-stats .inner{grid-template-columns:repeat(2,1fr);gap:14px}
+  .hero-stats b{font-size:22px}
+  .chapter{padding:20px}
+  .chapter-head{flex-wrap:wrap}
+  .chapter-stage{margin-left:0}
+  .subtitle{min-height:0}
+  .flow-item{grid-template-columns:44px 1fr;gap:14px}
+  .flow-dot{width:42px;height:42px;font-size:15px}
+  .flow-list::before{left:21px}
+  .flow-body{padding:18px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="nav">
+  <a class="brand" href="#top"><span class="brand-mark">傲</span><span>名著讲解 · 傲慢与偏见<small>PROJECT NOTES / 01</small></span></a>
+  <div class="nav-links" id="navLinks">
+    <a href="#fullvideo">完整成片</a>
+    <a href="#about">主题</a>
+    <a href="#process">生成步骤</a>
+    <a href="#chapters">八段成片</a>
+    <a href="#timeline">剪辑配置</a>
+    <a href="#files">源文件</a>
+  </div>
+  <button class="nav-toggle" id="navToggle" aria-label="展开菜单">☰</button>
+</nav>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="assets/images/08.jpg" alt="彭伯利庄园花园中并肩漫步的达西与伊丽莎白">
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <span class="eyebrow">CLASSIC LITERATURE · 名著深度解读</span>
+    <h1>傲慢与偏见<em>偏见是心灵的迷雾，傲慢是灵魂的高墙</em></h1>
+    <p class="hero-sub">一部名著讲解视频从零到成片的全过程记录：完整成片、标题立意、八段字幕、画面与视频提示词、配音音轨、剪映时间轴，所有素材与步骤完整公开。</p>
+    <div class="hero-tags"><span>文学名著深度解读</span><span>诗意哲理 + 故事讲述</span><span>9:16 竖屏</span><span>完整成片 02:47</span><span>8 段分镜</span></div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#fullvideo">▶ 观看完整讲解视频</a>
+      <a class="btn btn-ghost" href="#process">查看生成步骤 ↓</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="inner">
+      <div><b>01</b><span>标题与主题</span></div>
+      <div><b>08</b><span>段字幕 / 分镜</span></div>
+      <div><b>08</b><span>张 AI 生图</span></div>
+      <div><b>08</b><span>段动态成片</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="fullfilm" id="fullvideo">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-kicker">THE FULL FILM · 完整成片</div>
+      <h2>把偏见与傲慢，一次看完</h2>
+      <p>八段分镜、八段配音与字幕合成为一支约 2 分 47 秒的完整竖版讲解视频。点击画面即可播放，手机与电脑浏览器均支持。</p>
+    </div>
+    <div class="fullfilm-grid">
+      <div class="fullfilm-copy">
+        <p class="lead">偏见是心灵的迷雾，傲慢是灵魂的高墙。</p>
+        <p class="lead-sub">从舞会上的第一句冒犯，到彭伯利花园里的最后一次并肩，伊丽莎白与达西在误解中靠近，在自省中抵达平等的爱。完整成片按顺序串联八段情节，配有人声解说与字幕。</p>
+        <div class="film-meta"><span>时长 02:47</span><span>9:16 竖屏 · 720×1280</span><span>H.264 + AAC · 手机可播</span><span>含配音与字幕</span></div>
+        <div class="film-actions">
+          <a class="btn btn-primary" href="assets/videos/full.mp4" target="_blank" rel="noopener">⤢ 全屏观看 / 新窗口打开</a>
+          <a class="btn btn-download" href="assets/videos/full.mp4" download="傲慢与偏见_完整讲解视频.mp4">↓ 下载视频</a>
+        </div>
+        <p class="fullfilm-note">若手机端无法内联播放，可用上方按钮在新窗口打开；完整字幕文件也可 <a href="assets/字幕.srt" target="_blank" rel="noopener">在此查看</a>。</p>
+      </div>
+      <div>
+        <div class="phone-frame">
+          <video id="fullFilm" controls playsinline preload="metadata" poster="assets/images/08.jpg">
+            <source src="assets/videos/full.mp4" type="video/mp4">
+            您的浏览器不支持视频播放，请点击上方“全屏观看”。
+          </video>
+        </div>
+        <p class="phone-hint">点击播放 · 可拖动进度 / 全屏</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-kicker">THE THEME · 主题阐释</div>
+      <h2>一场关于认知的觉醒</h2>
+      <p>本视频以“认知的觉醒”为核心主题，探讨两位主人公如何在偏见与傲慢的双重迷雾中，逐步打破自我认知的局限，最终走向心灵的和解与真正的爱情。</p>
+    </div>
+    <div class="theme-grid">
+      <article class="theme-card"><span class="theme-num">壹</span><h3>偏见 · 心灵的迷雾</h3><p>伊丽莎白的偏见源于对第一印象的执念。她以为自己看得清明，实则被自身的判断力所蒙蔽——偏见让人看不清真相。</p></article>
+      <article class="theme-card"><span class="theme-num">贰</span><h3>傲慢 · 灵魂的高墙</h3><p>达西的傲慢源于阶级与身份的优越感。他筑起高墙隔绝他人，也囚禁了自己的真心——傲慢让人触不到温暖。</p></article>
+      <article class="theme-card"><span class="theme-num">叁</span><h3>觉醒 · 平等的凝视</h3><p>当伊丽莎白学会质疑自己的判断，当达西学会放下身段平视他人，他们才真正遇见彼此，也遇见了更好的自己。</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="pipeline" id="process">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-kicker">WORKFLOW · 生成步骤</div>
+      <h2>从一句话到一支片</h2>
+      <p>完整制作链路：确定标题主题 → 拆解情节字幕 → 生成分镜图 → 图生视频 → 录制配音并合成完整成片 → 配置剪映草稿 → 导出成片 → 发布上线。点击每一步可展开查看该阶段的详细内容。</p>
+    </div>
+    <div class="flow-list">
+
+      <div class="flow-item">
+        <div class="flow-dot">01</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>确定标题与主题</h3><span class="flow-file">scripts/01-title-theme.md</span></div>
+          <p>先定下全片的主张，再反推叙事结构。标题点出“偏见”与“傲慢”两个核心意象，主题锁定为“认知的觉醒”。</p>
+          <div class="io"><span class="tag">原著主题提炼</span><span class="arrow">→</span><span class="tag out">标题 + 主题阐释 + 视频定位</span></div>
+          <details><summary>展开该阶段要点</summary><div class="detail-text">视频标题：《傲慢与偏见：偏见是心灵的迷雾，傲慢是灵魂的高墙》
+定位：文学名著深度解读 / 诗意哲理 + 故事讲述 / 完整成片约 2 分 47 秒
+受众：文学爱好者、学生、追求深度思考的观众
+三层深意：偏见是迷雾 → 傲慢是高墙 → 觉醒是认知革命</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">02</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>拆解八段主要情节，写成解说字幕</h3><span class="flow-file">scripts/02-eight-plots.md</span></div>
+          <p>把整部小说压成八段关键情节，每段对应一条解说字幕与一个 5 秒镜头。情节推进同时承载“迷雾渐重 → 高墙渐低”的主题线。</p>
+          <div class="io"><span class="tag">原著情节</span><span class="arrow">→</span><span class="tag out">8 段字幕文案</span></div>
+          <details><summary>展开八段结构</summary><div class="detail-text">01 初遇 · 舞会 —— 傲慢与偏见的起点
+02 韦翰 · 谎言 —— 迷雾加重
+03 柯林斯 · 求婚 —— 现实的映照
+04 达西 · 第一次求婚 —— 高墙崩塌的前夜
+05 信件 · 真相 —— 迷雾初散
+06 彭伯利 · 重逢 —— 高墙渐低
+07 莉迪亚 · 风波 —— 考验中的真心
+08 再遇 · 终局 —— 迷雾散尽，高墙推倒</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">03</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>写画面描述与生图提示词，生成八张分镜图</h3><span class="flow-file">scripts/03-image-prompts.md</span></div>
+          <p>为每一段写详细的场景、人物、光线与构图描述，统一在“19 世纪初英国乡绅社会质感”的风格下生成静态画面。</p>
+          <div class="io"><span class="tag">字幕段落</span><span class="arrow">→</span><span class="tag out">8 张 9:16 分镜图</span><span class="tag out">对应 01.jpg – 08.jpg</span></div>
+          <details><summary>展开生图提示词示例（第一段）</summary><div class="detail-text">宽敞华丽的舞厅内，水晶吊灯散发着柔和的暖光，地板上映照着摇曳的烛火。身着低胸丝绸长裙的伊丽莎白站在人群边缘，手中握着一把折扇，目光望向舞池。不远处，达西身着黑色燕尾服，身姿挺拔，神情冷峻孤傲，正侧身与宾利交谈，眉宇间带着明显的疏离与不屑。周围是旋转起舞的绅士淑女，裙摆与礼服交织成流动的色彩。19世纪初英国乡绅社会质感风格。
+（完整八段提示词见下方“八段成片”各卡片切换标签）</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">04</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>基于分镜图写视频提示词，生成八段动态视频</h3><span class="flow-file">scripts/04-video-prompts.md</span></div>
+          <p>以静帧为参考图，补充镜头运动、光影变化与人物微表情，生成每段约 5 秒的竖版动态视频，保持油画与电影质感。</p>
+          <div class="io"><span class="tag">分镜图 + 视频提示词</span><span class="arrow">→</span><span class="tag out">8 段 MP4</span><span class="tag out">对应 01.mp4 – 08.mp4</span></div>
+          <details><summary>展开视频提示词示例（第一段）</summary><div class="detail-text">参考图：01_初遇舞会.jpg
+华丽的舞厅内，水晶吊灯轻轻摇曳，烛火闪烁。镜头从吊灯缓缓下移，展现舞池中旋转起舞的人群。伊丽莎白手持折扇站在人群边缘，目光略带失落望向舞池。达西在不远处侧身与宾利交谈，神情冷峻，偶尔不耐烦地瞥一眼四周。周围的绅士淑女们优雅地旋转，裙摆如花朵般绽放。暖黄色的烛光在每个人脸上流动，空气中弥漫着优雅而略带紧张的氛围。镜头最终定格在伊丽莎白与达西之间的空间，暗示两人命运的交汇。电影质感，柔和暖色调，19世纪初英国乡绅社会风格。</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">05</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>录制八段配音，合成完整讲解视频</h3><span class="flow-file">assets/audio/01–08.wav · assets/videos/full.mp4</span></div>
+          <p>为每段字幕配上解说人声，再将八段配音、字幕与动态画面按情节顺序对齐，合成为一支约 2 分 47 秒的完整竖版成片。本页可直接试听八段原始配音。</p>
+          <div class="io"><span class="tag">字幕文案</span><span class="arrow">→</span><span class="tag out">8 段 WAV 配音</span><span class="tag out">完整成片 MP4</span></div>
+          <details><summary>展开合成要点</summary><div class="detail-text">字幕时间轴：字幕_v3.srt（八段，逐段与配音对齐）
+配音：assets/audio/01.wav – 08.wav（原始人声，可在本页下方试听）
+成片：assets/videos/full.mp4（720×1280，30fps，H.264 + AAC，时长 02:46.97）
+播放优化：MP4 已做 fast-start 处理，moov 前置，手机端可边下边播</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">06</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>配置剪映草稿：视频轨 + 字幕轨 + 标题字幕</h3><span class="flow-file">scripts/05-jianying-draft.md</span></div>
+          <p>按 1080×1920 竖屏、8 段 × 5 秒搭建时间轴；叠加 8 条解说字幕，以及开场的标题与副标题字幕。</p>
+          <div class="io"><span class="tag">视频 + 文案</span><span class="arrow">→</span><span class="tag out">草稿配置方案</span><span class="tag out">40 秒时间轴</span></div>
+          <details><summary>展开草稿配置要点</summary><div class="detail-text">草稿名称：傲慢与偏见 · 名著讲解
+分辨率：1080 × 1920（竖屏 9:16）
+总时长：约 40 秒（8 段 × 5 秒）
+字幕：字号 42，白色描黑边；标题字号 72 金色加粗，副标题字号 40
+生成接口：/create_draft → /upload_file → /add_videos → /add_captions → /add_effects → /save_draft → /gen_video</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">07</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>上传素材、导出成片</h3><span class="flow-file">剪映小助手 API</span></div>
+          <p>通过剪映小助手 API 上传 8 个视频文件，写入时间轴与字幕轨后保存草稿，再按需导出最终视频。</p>
+          <div class="io"><span class="tag">草稿配置</span><span class="arrow">→</span><span class="tag out">剪映草稿</span><span class="tag out">导出视频（可选）</span></div>
+          <details><summary>展开所需资源</summary><div class="detail-text">简创 AIGC API Key（用于上传文件与导出视频）
+8 段已生成的视频文件
+已确定的字幕文案
+导出计费：0.3 元 / 分钟（可选步骤）</div></details>
+        </div>
+      </div>
+
+      <div class="flow-item">
+        <div class="flow-dot">08</div>
+        <div class="flow-body">
+          <div class="flow-top"><h3>整理素材、发布到公开网页</h3><span class="flow-file">GitHub Pages</span></div>
+          <p>把剧本、图片、视频与展示页一并提交到 GitHub 仓库，通过 GitHub Pages 发布为公开网站，任何人点开链接即可浏览与播放。</p>
+          <div class="io"><span class="tag">全部素材</span><span class="arrow">→</span><span class="tag out">GitHub 仓库</span><span class="tag out">公开网页链接</span></div>
+          <details><summary>展开发布信息</summary><div class="detail-text">站点入口：index.html
+完整成片：assets/videos/full.mp4
+图片：assets/images/01.jpg – 08.jpg
+分镜视频：assets/videos/01.mp4 – 08.mp4
+配音：assets/audio/01.wav – 08.wav
+字幕：assets/字幕.srt
+剧本原件：scripts/01-title-theme.md – 05-jianying-draft.md
+全部素材以相对路径嵌入，使用浏览器原生播放器，支持点击播放、进度拖动与全屏。</div></details>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="chapters">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-kicker">STORYBOARD · 八段成片</div>
+      <h2>八个镜头，一次完整的认知旅程</h2>
+      <p>每段展示分镜图、可播放的成片、解说字幕及对应的提示词。图片与视频均可点击查看大图 / 点击播放；两个标签可切换查看该段的生图提示词与视频提示词。</p>
+    </div>
+    <div class="chapters" id="chapterList"></div>
+    <noscript><p style="color:#776f63">请启用 JavaScript 以查看八段分镜与成片。</p></noscript>
+  </div>
+</section>
+
+<section class="timeline" id="timeline">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-kicker">EDITING · 剪辑配置</div>
+      <h2>40 秒时间轴是怎么排的</h2>
+      <p>以下是八段分镜草稿的主轨道配置：八段视频首尾相接，每段严格 5 秒，字幕轨与视频轨逐段对齐。完整成片在此基础上把每段画面与配音按字幕节奏展开，总时长 02:47。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>序号</th><th>片段</th><th>起始时间</th><th>结束时间</th><th>时长</th><th>视频文件</th></tr></thead>
+        <tbody id="timelineBody"></tbody>
+      </table>
+    </div>
+    <div class="timeline-notes">
+      <div class="note"><b>字幕轨</b><p>8 条解说字幕，与视频轨逐段对齐；字号 42，白色描黑边，保证在浅色画面中依然清晰。</p></div>
+      <div class="note"><b>标题字幕</b><p>开场 5 秒叠加两行：主标题“傲慢与偏见”（72 / 金色加粗 / 居中），副标题“偏见是心灵的迷雾，傲慢是灵魂的高墙”（40 / 白色 / 居中）。</p></div>
+      <div class="note"><b>画面规格</b><p>1080 × 1920 竖屏 9:16，总时长约 40 秒；片段之间可加淡入淡出转场。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="files">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-kicker">SOURCE FILES · 源文件</div>
+      <h2>工具链与全部原始文档</h2>
+      <p>下面五份文档是本项目从策划到剪辑的全部文字资产，均可在仓库中直接打开查看。</p>
+    </div>
+    <div class="tool-grid">
+      <div class="tool"><h3>AI 生图 / 图生视频</h3><p>以统一风格的画面描述生成八张分镜图，再以图片为参考生成每段动态视频。</p><code>03-image-prompts.md<br>04-video-prompts.md</code></div>
+      <div class="tool"><h3>剪映小助手 API</h3><p>用接口创建草稿、上传素材、写时间轴与字幕，最后导出成片。</p><code>/create_draft · /upload_file · /add_videos<br>/add_captions · /add_effects · /save_draft · /gen_video</code></div>
+      <div class="tool"><h3>GitHub Pages</h3><p>静态站点托管，图片与视频以相对路径加载，无需后端即可公开访问。</p><code>index.html + assets/ + scripts/</code></div>
+    </div>
+    <h3 class="file-title">原始配音音轨（点击试听）</h3>
+    <div class="audio-grid">
+      <div class="audio-item"><b>01 · 初遇舞会</b><audio controls preload="none" src="assets/audio/01.wav"></audio></div>
+      <div class="audio-item"><b>02 · 韦翰谎言</b><audio controls preload="none" src="assets/audio/02.wav"></audio></div>
+      <div class="audio-item"><b>03 · 柯林斯求婚</b><audio controls preload="none" src="assets/audio/03.wav"></audio></div>
+      <div class="audio-item"><b>04 · 第一次求婚</b><audio controls preload="none" src="assets/audio/04.wav"></audio></div>
+      <div class="audio-item"><b>05 · 信件真相</b><audio controls preload="none" src="assets/audio/05.wav"></audio></div>
+      <div class="audio-item"><b>06 · 彭伯利重逢</b><audio controls preload="none" src="assets/audio/06.wav"></audio></div>
+      <div class="audio-item"><b>07 · 莉迪亚风波</b><audio controls preload="none" src="assets/audio/07.wav"></audio></div>
+      <div class="audio-item"><b>08 · 再遇终局</b><audio controls preload="none" src="assets/audio/08.wav"></audio></div>
+    </div>
+    <p style="font-size:12px;color:var(--muted);margin:12px 0 32px">八段配音为项目原始 WAV 素材，与完整成片中的人声一致。</p>
+    <h3 class="file-title">剧本与配置文档</h3>
+    <div class="file-list">
+      <a class="file-link" href="scripts/01-title-theme.md" target="_blank" rel="noopener"><span class="file-icon">01</span><span><b>标题与主题</b><span>01-title-theme.md · 立意与定位</span></span></a>
+      <a class="file-link" href="scripts/02-eight-plots.md" target="_blank" rel="noopener"><span class="file-icon">02</span><span><b>八段主要情节</b><span>02-eight-plots.md · 完整字幕</span></span></a>
+      <a class="file-link" href="scripts/03-image-prompts.md" target="_blank" rel="noopener"><span class="file-icon">03</span><span><b>画面描述 · 生图提示词</b><span>03-image-prompts.md · 八段分镜</span></span></a>
+      <a class="file-link" href="scripts/04-video-prompts.md" target="_blank" rel="noopener"><span class="file-icon">04</span><span><b>视频生成提示词</b><span>04-video-prompts.md · 镜头与光影</span></span></a>
+      <a class="file-link" href="scripts/05-jianying-draft.md" target="_blank" rel="noopener"><span class="file-icon">05</span><span><b>剪映草稿配置方案</b><span>05-jianying-draft.md · 时间轴与字幕</span></span></a>
+      <a class="file-link" href="assets/字幕.srt" target="_blank" rel="noopener"><span class="file-icon">SRT</span><span><b>完整成片字幕</b><span>字幕.srt · 八段时间轴</span></span></a>
+      <a class="file-link" href="assets/videos/full.mp4" target="_blank" rel="noopener"><span class="file-icon">MP4</span><span><b>完整讲解视频</b><span>full.mp4 · 02:47 · 可播放/下载</span></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div><h2>傲慢与偏见 · 名著讲解</h2><p>偏见是心灵的迷雾，傲慢是灵魂的高墙。</p></div>
+      <a class="btn btn-ghost" href="#top">回到顶部 ↑</a>
+    </div>
+    <div class="footer-bottom">
+      <span>文学名著深度解读 · 1 支完整成片 / 8 段分镜 / 8 张生图 / 8 段配音 · 全部素材公开</span>
+      <span><a href="https://github.com/LYQ-123-lab" target="_blank" rel="noopener">GitHub @ LYQ-123-lab</a></span>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<script>
+const episodes = [
+  {
+    no:"01", title:"初遇 · 舞会", stage:"傲慢与偏见的起点",
+    subtitle:`尼日斐花园舞会上，达西因出身显贵、性情孤傲，当众拒绝邀请伊丽莎白跳舞，并称她“还算可以，但还没漂亮到打动我的心”。这句话如同一粒种子，在伊丽莎白心中埋下了偏见的根。`,
+    imagePrompt:`宽敞华丽的舞厅内，水晶吊灯散发着柔和的暖光，地板上映照着摇曳的烛火。身着低胸丝绸长裙的伊丽莎白站在人群边缘，手中握着一把折扇，目光望向舞池。不远处，达西身着黑色燕尾服，身姿挺拔，神情冷峻孤傲，正侧身与宾利交谈，眉宇间带着明显的疏离与不屑。周围是旋转起舞的绅士淑女，裙摆与礼服交织成流动的色彩。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：01_初遇舞会.jpg。华丽的舞厅内，水晶吊灯轻轻摇曳，烛火闪烁。镜头从吊灯缓缓下移，展现舞池中旋转起舞的人群。伊丽莎白手持折扇站在人群边缘，目光略带失落望向舞池。达西在不远处侧身与宾利交谈，神情冷峻，偶尔不耐烦地瞥一眼四周。周围的绅士淑女们优雅地旋转，裙摆如花朵般绽放。暖黄色的烛光在每个人脸上流动，空气中弥漫着优雅而略带紧张的氛围。镜头最终定格在伊丽莎白与达西之间的空间，暗示两人命运的交汇。电影质感，柔和暖色调，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"02", title:"韦翰 · 谎言", stage:"迷雾加重",
+    subtitle:`军官韦翰风度翩翩，向伊丽莎白诉说达西如何剥夺他的遗产、毁掉他的前程。伊丽莎白对达西的厌恶与日俱增，她深信自己的判断，却不知已被谎言的迷雾层层包裹。`,
+    imagePrompt:`午后的小镇街道旁，一棵枝繁叶茂的老橡树下，韦翰身着红色军官制服，面容英俊，嘴角带着迷人的微笑，正低头向伊丽莎白娓娓诉说。伊丽莎白侧耳倾听，眉头微蹙，眼中满是同情与愤慨。阳光透过树叶洒下斑驳的光影，远处可见小镇的石砌房屋与白色篱笆。韦翰的手势优雅而富有表现力，仿佛正在讲述一个令人心碎的故事。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：02_韦翰谎言.jpg。午后阳光透过老橡树的枝叶，在地面投下斑驳的光影，光影随微风轻轻晃动。韦翰身着红色军官制服，站在伊丽莎白对面，手势优雅而富有感染力地诉说着。他的表情从温和逐渐转为沉痛，仿佛在讲述不堪回首的往事。伊丽莎白侧耳倾听，眉头渐渐蹙起，眼中的同情逐渐加深，最后化作一丝愤慨。远处小镇的街道上偶尔有行人走过，树叶沙沙作响。镜头缓慢环绕两人，从不同角度捕捉他们的神情变化。油画质感，温暖自然光线，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"03", title:"柯林斯 · 求婚", stage:"现实的映照",
+    subtitle:`柯林斯牧师向伊丽莎白求婚，他功利、滑稽，却代表着当时女性面对的婚姻困境。伊丽莎白断然拒绝，她不愿为金钱和地位出卖灵魂——这份清醒，恰恰反衬出她在达西问题上的盲目。`,
+    imagePrompt:`班纳特家的会客厅内，壁炉中火焰跳动，映照出满室的温馨与一丝尴尬。柯林斯牧师身着略显不合身的黑色礼服，站姿僵硬，表情郑重其事，正弯腰向伊丽莎白滔滔不绝地说着什么，手中还捏着一本小册子。伊丽莎白坐在碎花布面的扶手椅上，侧身避开他的目光，嘴角强忍笑意，眼中却透着坚定的拒绝。房间里摆满了刺绣靠垫、瓷器摆件和绿植。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：03_柯林斯求婚.jpg。班纳特家温馨的会客厅内，壁炉中的火焰跳动着，光影在墙上摇曳。柯林斯牧师站在伊丽莎白面前，身体微微前倾，嘴巴一张一合，滔滔不绝地说着话，手中的小册子随着他的手势上下挥动。他的表情严肃而自满，时而点头时而抬手，显得郑重其事又滑稽可笑。伊丽莎白坐在碎花扶手椅上，侧身对着他，目光飘向别处，嘴角微微抽动，强忍着不笑出来，但眼中透着坚定的拒绝。壁炉中的火焰噼啪作响，偶尔有火星迸出。镜头在两人之间来回切换，捕捉这尴尬又有趣的场面。温暖室内光，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"04", title:"达西 · 第一次求婚", stage:"高墙崩塌的前夜",
+    subtitle:`达西无法抑制对伊丽莎白的爱意，在矛盾与挣扎中向她求婚。他的告白中带着与生俱来的傲慢，而伊丽莎白的拒绝如暴风骤雨——她痛斥他拆散简和宾利，毁了韦翰的人生。两人在雨中对峙，骄傲与偏见碰撞出最尖锐的火花。`,
+    imagePrompt:`滂沱大雨中，一座古老的石制教堂旁，达西浑身湿透，黑色的礼服紧贴身体，头发凌乱地贴在额前，他面向伊丽莎白，神情痛苦而挣扎，仿佛正在说出积压已久的话语。伊丽莎白站在他对面，白色的长裙被雨水浸染，面色苍白而愤怒，嘴唇紧抿，眼中闪着泪光与怒火。雨幕模糊了两人之间的距离，却让情绪更加清晰锐利。背景是阴沉的天空和远处的田野。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：04_第一次求婚.jpg。滂沱大雨中，古老的石制教堂旁，雨水如注地倾泻而下。达西站在伊丽莎白对面，浑身湿透，头发贴在额前，他的胸膛剧烈起伏，情绪激动。他张开嘴，似乎在艰难地说出那些埋藏已久的话语，雨水顺着他的脸颊流下，分不清是雨还是泪。伊丽莎白面色苍白，嘴唇紧抿，眼中闪着泪光与怒火，她用力摇头，然后激烈地反驳，手指颤抖地指向他。雨幕在两人之间形成一道模糊的屏障。远处的田野在雨水中显得朦胧。风吹动伊丽莎白湿透的裙摆和发丝。镜头缓慢推进，捕捉两人脸上的每一丝痛苦与愤怒。冷色调，电影级雨景效果，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"05", title:"信件 · 真相", stage:"迷雾初散",
+    subtitle:`达西留下一封长信，逐条解释伊丽莎白的指控：韦翰是个挥霍无度的骗子，简对宾利的冷淡让他误以为她并不动心。伊丽莎白读完信，如遭雷击——她第一次开始怀疑自己的判断力，那层笼罩心灵的迷雾，终于裂开了一道缝隙。`,
+    imagePrompt:`伊丽莎白坐在卧室的窗边，手中展开一封厚厚的羊皮纸信件，信纸在她手中微微颤抖。清晨的阳光透过白色蕾丝窗帘洒进来，照亮她苍白的面容和失神的双眼。她的嘴唇微微张开，眉头紧锁，仿佛刚刚遭受了巨大的冲击。床边的小桌上放着一个烛台和一杯早已冷却的茶，窗外是薄雾笼罩的花园。信纸密密麻麻写满了字，墨迹清晰。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：05_信件真相.jpg。清晨的卧室里，柔和的阳光透过白色蕾丝窗帘洒进来，空气中弥漫着细小的尘埃。伊丽莎白坐在窗边的椅子上，手中展开一封厚厚的羊皮纸信件。她的目光在字里行间移动，越读越快，手指微微颤抖。她的表情从疑惑逐渐变成震惊，然后是难以置信，最后化作深深的失神。她的嘴唇微微张开，呼吸变得急促。信件在她手中轻轻颤动。窗外的薄雾缓缓流动，花园在雾中若隐若现。床边小桌上的茶杯冒着微弱的热气，然后渐渐消散。镜头从信件上的文字缓缓上移，定格在伊丽莎白苍白的脸上。柔和晨光，油画质感，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"06", title:"彭伯利 · 重逢", stage:"高墙渐低",
+    subtitle:`伊丽莎白随舅父母游览达西的庄园彭伯利，意外与他重逢。她看到的不再是那个傲慢的贵族，而是一个谦和、仁厚的主人——仆人们交口称赞，达西对她的舅父母礼遇有加。两人之间的高墙，正在悄然瓦解。`,
+    imagePrompt:`彭伯利庄园广阔的草坪上，达西身着简洁的深灰色骑马装，神情温和而惊喜，正快步走向伊丽莎白。伊丽莎白穿着淡蓝色的散步长裙，手中挽着舅母的手臂，脸上带着意外与一丝局促。背景是宏伟的石砌庄园宅邸，前方有精心修剪的灌木、喷泉和蜿蜒的小径，远处是连绵起伏的绿色山丘和湖泊。阳光明媚，空气清新，一切都显得宁静而美好。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：06_彭伯利重逢.jpg。彭伯利庄园广阔的草坪上，阳光明媚，微风轻轻吹动草地。伊丽莎白挽着舅母的手臂，悠闲地走在庄园小径上，好奇地四处打量，脸上带着欣赏的微笑。不远处，达西身着深灰色骑马装，正快步向她们走来，脸上带着意外又惊喜的神情。他的步伐从快到慢，最后在两人面前停下，微微欠身致意。伊丽莎白的表情从惊讶转为一丝局促，然后礼貌地微笑。舅母在一旁温和地看着两人。背景中，宏伟的石砌庄园在阳光下熠熠生辉，喷泉的水珠在空中闪烁。远处的湖泊波光粼粼，山丘连绵起伏。镜头缓缓拉远，展现庄园的壮丽与三人重逢的美好瞬间。明亮温暖色调，油画质感，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"07", title:"莉迪亚 · 风波", stage:"考验中的真心",
+    subtitle:`小妹莉迪亚与韦翰私奔的消息传来，伊丽莎白陷入绝望。危急时刻，达西默默出手，找到两人并出钱促成婚事，保全了班纳特家的名誉。他不图回报，只因不愿让她伤心。真正的爱，从不是高高在上的施舍，而是放低身段的守护。`,
+    imagePrompt:`昏暗的伦敦小旅馆房间内，陈设简陋而凌乱，莉迪亚穿着花哨但廉价的衣裙，坐在床边，脸上带着一丝茫然与不安。韦翰站在窗前，背对光线，身影模糊，神情不耐烦地望着窗外。桌上散落着几枚硬币和一张皱巴巴的纸条。远处的门似乎被推开了一道缝，一道高大的身影逆光而立，带来一丝紧张而神秘的气息。窗外是灰蒙蒙的伦敦街道。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：07_莉迪亚风波.jpg。昏暗的伦敦小旅馆房间内，光线从灰蒙蒙的窗外透进来，空气中弥漫着压抑的气息。莉迪亚穿着花哨的衣裙坐在床边，眼神茫然，手指无意识地绞着裙摆，偶尔不安地抬头看一眼韦翰。韦翰站在窗前，背对房间，双手插在口袋里，不耐烦地望着窗外灰蒙蒙的伦敦街道。他偶尔叹一口气，身体微微晃动。桌上散落着几枚硬币和一张皱巴巴的纸条。突然，门外传来脚步声，门缝中透出一道光线，一个高大的身影逆光出现在门口。房间里的空气仿佛凝固了。莉迪亚惊讶地抬头看向门口，韦翰也缓缓转过身，脸上带着警惕。镜头缓慢推向门口的身影，营造出紧张而神秘的氛围。灰暗冷色调，电影级光影，19世纪初英国乡绅社会风格。`
+  },
+  {
+    no:"08", title:"再遇 · 终局", stage:"迷雾散尽，高墙推倒",
+    subtitle:`凯瑟琳夫人的阻拦反而促成了两人的坦诚。达西再次求婚，伊丽莎白含泪应允。此刻的他们，一个放下了傲慢，一个走出了偏见——当心灵的迷雾散尽，当灵魂的高墙推倒，他们终于在平等的目光中，遇见了真正的彼此。`,
+    imagePrompt:`夕阳西下，彭伯利庄园的花园中，达西与伊丽莎白并肩漫步在一条铺满落叶的小径上。达西微微侧头看向伊丽莎白，眼中满是温柔与深情，伊丽莎白则低头浅笑，脸颊泛红，手指轻轻交握在身前。金色的晚霞染红了天空，映照在两人身上，周围是盛开的玫瑰丛和古老的橡树。空气中仿佛都弥漫着幸福的气息，两人之间再无隔阂，只有平静而深沉的爱意。19世纪初英国乡绅社会质感风格。`,
+    videoPrompt:`参考图：08_再遇终局.jpg。夕阳西下，彭伯利庄园的花园中，金色的晚霞染红了整片天空。达西与伊丽莎白并肩漫步在铺满落叶的小径上，脚步缓慢而从容。达西微微侧头看着伊丽莎白，眼中满是温柔与深情，嘴角带着幸福的微笑。伊丽莎白低头浅笑，脸颊泛红，手指轻轻交握在身前，偶尔抬眼与达西对视，然后又羞涩地低下头。两人之间没有话语，却充满了默契与甜蜜。周围的玫瑰丛在晚风中轻轻摇曳，落叶缓缓飘落。远处的庄园宅邸沐浴在金色的夕阳中。镜头从两人身后缓缓跟随，然后环绕到正面，捕捉他们脸上幸福的表情。最后镜头缓缓拉远，两人的身影在金色夕阳中渐行渐远，消失在花园深处。温暖金色调，油画质感，浪漫唯美，19世纪初英国乡绅社会风格。`
+  }
+];
+
+const list = document.getElementById("chapterList");
+list.innerHTML = episodes.map((ep,i)=>`
+  <article class="chapter" id="chapter-${ep.no}">
+    <div class="chapter-head">
+      <span class="chapter-num">${ep.no}</span>
+      <h3>${ep.title}</h3>
+      <span class="chapter-stage">${ep.stage}</span>
+    </div>
+    <div class="chapter-grid">
+      <div>
+        <div class="media-pair">
+          <figure class="frame">
+            <div class="viewport"><img src="assets/images/${ep.no}.jpg" alt="${ep.title} 分镜图" loading="lazy"></div>
+            <figcaption>分镜图 · ${ep.no}.jpg</figcaption>
+          </figure>
+          <figure class="frame">
+            <div class="viewport">
+              <video controls playsinline preload="none" poster="assets/images/${ep.no}.jpg">
+                <source src="assets/videos/${ep.no}.mp4" type="video/mp4">
+                您的浏览器不支持视频播放。
+              </video>
+            </div>
+            <figcaption>动态成片 · ${ep.no}.mp4</figcaption>
+          </figure>
+        </div>
+        <p class="media-hint">点击视频中央播放键观看 · 9:16 竖版</p>
+      </div>
+      <div>
+        <div class="sub-label">解说字幕 / SUBTITLE</div>
+        <p class="subtitle">${ep.subtitle}</p>
+        <div class="tabs" role="tablist" aria-label="${ep.title} 提示词切换">
+          <button class="tab ${i===0?'active':''}" data-tab="img-${ep.no}">生图提示词</button>
+          <button class="tab" data-tab="vid-${ep.no}">视频提示词</button>
+        </div>
+        <div class="panel ${i===0?'active':''}" id="img-${ep.no}"><p>${ep.imagePrompt}</p></div>
+        <div class="panel" id="vid-${ep.no}"><p>${ep.videoPrompt}</p></div>
+      </div>
+    </div>
+  </article>
+`).join("");
+
+document.querySelectorAll(".tab").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    const card = btn.closest(".chapter");
+    card.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));
+    card.querySelectorAll(".panel").forEach(p=>p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.tab).classList.add("active");
+  });
+});
+
+const timelineRows = episodes.map(ep=>{
+  const start = (parseInt(ep.no,10)-1)*5;
+  const fmt = s => String(s*1000000);
+  return `<tr><td>${ep.no}</td><td><code>${ep.title}</code></td><td>${fmt(start)}</td><td>${fmt(start+5)}</td><td>5 秒</td><td><code>${ep.no}.mp4</code></td></tr>`;
+});
+document.getElementById("timelineBody").innerHTML = timelineRows.join("");
+
+const navToggle = document.getElementById("navToggle");
+const navLinks = document.getElementById("navLinks");
+navToggle.addEventListener("click",()=>navLinks.classList.toggle("open"));
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));
+
+const sections = ["fullvideo","about","process","chapters","timeline","files"];
+const navAnchors = [...navLinks.querySelectorAll("a")];
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      navAnchors.forEach(a=>a.classList.toggle("active", a.getAttribute("href")==="#"+entry.target.id));
+    }
+  });
+},{rootMargin:"-30% 0px -60% 0px"});
+sections.forEach(id=>{const el=document.getElementById(id); if(el) observer.observe(el);});
+</script>
+</body>
+</html>

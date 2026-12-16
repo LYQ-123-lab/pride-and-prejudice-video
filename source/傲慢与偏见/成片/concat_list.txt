@@ -1,0 +1,8 @@
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_01.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_02.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_03.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_04.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_05.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_06.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_07.mp4'
+file 'c:\Users\41339\Desktop\刘源泉作业1\傲慢与偏见\成片\adj_08.mp4'
